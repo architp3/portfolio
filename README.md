@@ -1,2 +1,2 @@
 # portfolio
-Portfolio website showcasing all projects and work experience
+This is Archit Pimple's portfolio website
